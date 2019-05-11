@@ -10,3 +10,17 @@ The latest released version of the plugin is available for download in the Relea
 ### Configuring the Plugin
 Upon first installation you will be asked to configure the plugin; please see the instructions on the configuration screen for more information. Notably, if you choose not to enter your Indigo credentials, you will need to install the IWS Plugin manually and update with each plugin update.<br />
 ![](<https://github.com/RogueProeliator/DomoPad-Plugin/blob/master/Documentation/Help/PluginConfigurationScreen.png>)
+
+# Plugin Devices
+### Android Remote Client
+You are not required to create Indigo devices for each physical Android device that you wish to use Domotics Pad; however, creating devices will allow you some advanced functionality such as sending the device push notifications and alerts. When you create a new device of type Android Remote Client, you will see the following configuration screen:<br />
+![Android Remote Client Configuration Screen](<https://github.com/RogueProeliator/DomoPad-Plugin/blob/master/Documentation/Help/AndroidClientDeviceConfigScreen.png>)
+
+You need only click the Save button on this screen! Once you have paired a device (see below), the pairing ID will appear here; if you wish to deauthorize a device from receiving notifications or other (future) features, you need only return and click the Clear Pairing (this allows you to easily clear, rather than delete, the Indigo device should you get a new phone/tablet/etc.)
+
+### Pairing via Domotics Pad
+Once you have the Indigo device created, you can now pair the physical Android device. To do so, launch DomoPad on your device and navigate to the Indigo device via the Devices screen. You should see the new device with a status of "Not Paired":<br />
+![Domotics Pad Devices Screen](<https://github.com/RogueProeliator/DomoPad-Plugin/blob/master/Documentation/Help/DomoticsPad_DeviceListing_Unpaired.png>)
+
+Single touch on the device to bring up its default action; click the Pair button to complete the process:<br />
+![Domotics Pad Pairing Screen](<https://github.com/RogueProeliator/DomoPad-Plugin/blob/master/Documentation/Help/DomoticsPad_DeviceListing_PairAction.png>)
