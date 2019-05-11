@@ -24,3 +24,18 @@ Once you have the Indigo device created, you can now pair the physical Android d
 
 Single touch on the device to bring up its default action; click the Pair button to complete the process:<br />
 ![Domotics Pad Pairing Screen](<https://github.com/RogueProeliator/DomoPad-Plugin/blob/master/Documentation/Help/DomoticsPad_DeviceListing_PairAction.png>)
+
+### Video Feed Device
+You may define a Video Feed Device which accepts an RTSP URL, such as from an IP Security Camera. Once defined, clicking on this within the Domotics Pad application will pull up the feed for a live view.
+
+# Available Device states
+### Android Client
+The plugin tracks several states of the client device; most, however, require that the device enable the Indigo Status Updates within the Domotics Pad application.  Please see the settings screen of the application on your mobile device for more information.
+
+- **isPaired** - Tracks whether or not the Indigo device has been paired to a mobile device
+- **modelName** - The model name of the paired device
+- **batteryLevel** - Battery level (0 - 100) of the mobile device
+- **batteryStatus** - The current battery status of the device (Charged / NotCharging)
+- **longitude** - The longitude coordinate from the devices GPS; only available if you have opted to send location info within the Domotics Pad mobile device's settings
+- **latitude** - The latitude coordinate from the devices GPS; only available if you have opted to send location info within the Domotics Pad mobile device's settings
+- **locationFixTime** - The time that the last GPS coordinate was obtained; only available if you have opted to send location info within the Domotics Pad mobile device's settings
