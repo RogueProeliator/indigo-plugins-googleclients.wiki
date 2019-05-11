@@ -9,4 +9,4 @@ The latest released version of the plugin is available for download in the Relea
 
 ### Configuring the Plugin
 Upon first installation you will be asked to configure the plugin; please see the instructions on the configuration screen for more information. Notably, if you choose not to enter your Indigo credentials, you will need to install the IWS Plugin manually and update with each plugin update.<br />
-![Plugin Configuration Screen](<Documentation/Help/PluginConfigurationScreen.png>)
+![](<https://github.com/RogueProeliator/IndigoPlugins-Plex-Server-Manager-Plugin/blob/master/Documentation/Help/PluginConfigurationScreen.png>)
